@@ -1,0 +1,95 @@
+## CH1
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	802	5.2	7.50	106.9	
+2	True	Auto	PK	847	-3.2	5.00	169.4	
+3	True	Auto	PK	1054	3.1	7.50	140.5	
+4	True	Auto	PK	2573	-3.0	4.30	598.4	
+5	True	Auto	PK	2826	6.0	3.29	859.0	
+6	True	Auto	PK	4415	2.3	5.43	813.1	
+7	True	Auto	PK	5601	-6.3	5.00	1120	
+8	True	Auto	PK	11121	-4.7	1.85	6011	
+9	True	Auto	PK	14045	-2.3	2.36	5951	
+10	True	Auto	PK	15723	-2.8	5.00	3145	
+
+
+## CH3
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	69	-1.9	5.00	13.80	
+2	True	Auto	PK	93	-9.4	4.22	22.04	
+3	True	Auto	PK	218	6.0	6.41	34.01	
+4	True	Auto	PK	261	-2.9	2.49	104.8	
+5	True	Auto	PK	1180	-2.9	4.83	244.3	
+6	True	Auto	PK	1281	6.0	7.50	170.8	
+7	True	Auto	PK	1414	-9.0	5.00	282.8	
+8	True	Auto	PK	1922	2.7	7.50	256.3	
+9	True	Auto	PK	4857	-6.1	5.00	971.4	
+10	True	Auto	PK	5324	6.0	7.50	709.9	
+
+
+## CH2
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	758	-2.8	3.92	193.4	
+2	True	Auto	PK	890	-2.9	5.00	178.0	
+3	True	Auto	PK	1086	2.5	7.50	144.8	
+4	True	Auto	PK	1938	-3.6	3.21	603.7	
+5	True	Auto	PK	2405	4.4	6.56	366.6	
+6	True	Auto	PK	2982	6.0	4.32	690.3	
+7	True	Auto	PK	4170	-4.6	1.08	3861	
+8	True	Auto	PK	8290	1.8	5.74	1444	
+9	True	Auto	PK	12400	-5.2	1.00	12400	
+10	True	Auto	PK	16266	-4.1	1.90	8561	
+
+## CH4
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	97	-3.5	5.00	19.40	
+2	True	Auto	PK	103	4.4	7.50	13.73	
+3	True	Auto	PK	187	-4.5	4.06	46.06	
+4	True	Auto	PK	270	-7.8	1.22	221.3	
+5	True	Auto	PK	309	-3.4	3.38	91.42	
+6	True	Auto	PK	712	6.0	1.61	442.2	
+7	True	Auto	PK	865	-5.2	5.00	173.0	
+8	True	Auto	PK	1026	3.5	7.50	136.8	
+9	True	Auto	PK	1140	-7.7	5.00	228.0	
+10	True	Auto	PK	1295	-3.5	5.00	259.0	
+
+
+## CH5
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	89	-6.4	5.00	17.80	
+2	True	Auto	PK	121	-6.8	3.29	36.78	
+3	True	Auto	PK	142	-12.0	1.74	81.61	
+4	True	Auto	PK	170	-12.0	3.06	55.56	
+5	True	Auto	PK	231	6.0	1.00	231.0	
+6	True	Auto	PK	242	-5.5	5.00	48.40	
+7	True	Auto	PK	1135	-7.5	5.00	227.0	
+8	True	Auto	PK	1430	-5.1	5.00	286.0	
+9	True	Auto	PK	1518	4.5	7.50	202.4	
+10	True	Auto	PK	1734	-5.2	5.00	346.8	
+
+
+## CH6
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	95	-4.3	5.00	19.00	
+2	True	Auto	PK	113	-8.6	5.00	22.60	
+3	True	Auto	PK	173	-12.0	4.00	43.25	
+4	True	Auto	PK	187	-3.4	5.00	37.40	
+5	True	Auto	PK	231	6.0	5.43	42.54	
+6	True	Auto	PK	257	-3.0	5.00	51.40	
+7	True	Auto	PK	299	-8.0	2.43	123.0	
+8	True	Auto	PK	1020	6.0	7.00	145.7	
+9	True	Auto	PK	1128	-5.2	5.00	225.6	
+10	True	Auto	PK	1579	-3.2	3.47	455.0	
+11	True	Auto	PK	1672	6.0	7.50	222.9	
+12	True	Auto	PK	1779	3.8	7.03	253.1	

@@ -1,0 +1,225 @@
+## CH1
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	1056	3.5	7.5	140.8	
+2	True	Auto	PK	1179	-3.6	4.1	287.6	
+3	True	Auto	PK	1337	1.8	7.5	178.3	
+4	True	Auto	PK	1459	-3.3	5.0	291.8	
+5	True	Auto	PK	1579	4.0	7.5	210.5	
+6	True	Auto	PK	2054	-4.0	4.2	489.0	
+7	True	Auto	PK	2444	-6.1	3.3	740.6	
+8	True	Auto	PK	3258	-2.5	5.0	651.6	
+9	True	Auto	PK	3961	-2.6	5.0	792.2	
+10	True	Auto	PK	4825	5.0	2.5	1930	
+11	True	Auto	PK	5284	-7.2	2.6	2032	
+12	True	Auto	PK	5774	-3.4	5.0	1155	
+13	True	Auto	PK	6216	3.8	7.5	828.8	
+14	True	Auto	PK	6655	-2.3	5.0	1331	
+15	True	Auto	PK	7329	4.9	5.6	1309	
+16	True	Auto	PK	7951	-2.6	5.0	1590	
+17	True	Auto	PK	8997	2.9	3.4	2646	
+18	True	Auto	PK	10505	-2.9	2.9	3622	
+19	True	Auto	PK	12996	-2.1	3.9	3332	
+20	True	Auto	PK	15308	-5.8	2.8	5467	
+21	True	Auto	PK	15505	6.0	1.0	15505	
+22	True	Auto	None	
+23	True	Auto	None	
+24	True	Auto	None	
+25	True	Auto	None	
+26	True	Auto	None	
+27	True	Auto	None	
+28	True	Auto	None	
+29	True	Auto	None	
+30	True	Auto	None	
+31	True	Auto	None	
+
+
+
+## CH3
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	68	-0.6	5.0	13.60	
+2	True	Auto	PK	80	2.2	6.6	12.12	
+3	True	Auto	PK	90	-6.8	5.0	18.00	
+4	True	Auto	PK	107	-2.6	5.0	21.40	
+5	True	Auto	PK	137	-2.6	4.1	33.41	
+6	True	Auto	PK	149	2.6	7.5	19.87	
+7	True	Auto	PK	172	-3.6	5.0	34.40	
+8	True	Auto	PK	276	-1.2	5.0	55.20	
+9	True	Auto	PK	777	3.6	7.5	103.6	
+10	True	Auto	PK	790	-2.7	4.8	164.6	
+11	True	Auto	PK	982	-1.3	5.0	196.4	
+12	True	Auto	PK	1028	5.5	7.5	137.1	
+13	True	Auto	PK	1150	-3.0	5.0	230.0	
+14	True	Auto	PK	1283	6.0	7.5	171.1	
+15	True	Auto	PK	1403	-7.0	5.0	280.6	
+16	True	Auto	PK	1474	-0.7	5.0	294.8	
+17	True	Auto	PK	1526	0.9	7.5	203.5	
+18	True	Auto	PK	4194	6.0	2.3	1823	
+19	True	Auto	PK	4680	-9.5	3.5	1337	
+20	True	Auto	PK	5346	6.0	7.5	712.8	
+21	True	Auto	PK	6065	-2.2	4.9	1238	
+22	True	Auto	PK	6274	6.0	6.5	965.2	
+23	True	Auto	PK	6743	-4.2	5.0	1349	
+24	True	Auto	PK	8370	2.7	1.6	5231	
+25	True	Auto	PK	9700	-12.0	1.0	9700	
+26	True	Auto	PK	10286	1.8	4.4	2338	
+27	True	Auto	PK	12338	3.5	7.0	1763	
+28	True	Auto	None	
+29	True	Auto	None	
+30	True	Auto	None	
+31	True	Auto	None	
+
+
+
+
+## CH2
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	1105	3.9	7.5	147.3	
+2	True	Auto	PK	1175	-3.3	5.0	235.0	
+3	True	Auto	PK	1373	-2.9	2.6	528.1	
+4	True	Auto	PK	1965	-11.6	2.4	818.7	
+5	True	Auto	PK	2724	-7.1	4.3	633.5	
+6	True	Auto	PK	2781	6.0	2.7	1030	
+7	True	Auto	PK	3319	-4.8	5.0	663.8	
+8	True	Auto	PK	3878	-3.7	4.8	807.9	
+9	True	Auto	PK	4561	-9.4	1.8	2534	
+10	True	Auto	PK	5549	-2.9	5.0	1110	
+11	True	Auto	PK	5604	6.0	1.0	5604	
+12	True	Auto	PK	6949	-5.6	5.0	1390	
+13	True	Auto	PK	8196	1.6	2.6	3152	
+14	True	Auto	PK	10034	-2.6	5.0	2007	
+15	True	Auto	PK	10780	2.4	6.3	1711	
+16	True	Auto	PK	11577	-2.4	5.0	2315	
+17	True	Auto	PK	14939	-2.2	2.3	6495	
+18	True	Auto	None	
+19	True	Auto	None	
+20	True	Auto	None	
+21	True	Auto	None	
+22	True	Auto	None	
+23	True	Auto	None	
+24	True	Auto	None	
+25	True	Auto	None	
+26	True	Auto	None	
+27	True	Auto	None	
+28	True	Auto	None	
+29	True	Auto	None	
+30	True	Auto	None	
+31	True	Auto	None	
+
+
+
+## CH4
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	180	-0.9	5.0	36.00	
+2	True	Auto	PK	243	1.6	4.4	55.23	
+3	True	Auto	PK	262	-9.1	1.3	201.5	
+4	True	Auto	PK	296	-1.1	5.0	59.20	
+5	True	Auto	PK	324	-1.4	4.1	79.02	
+6	True	Auto	PK	968	-2.8	5.0	193.6	
+7	True	Auto	PK	972	3.6	4.5	216.0	
+8	True	Auto	PK	1033	2.8	7.5	137.7	
+9	True	Auto	PK	1194	-6.8	3.9	306.2	
+10	True	Auto	PK	1419	1.9	7.5	189.2	
+11	True	Auto	PK	1509	-2.5	5.0	301.8	
+12	True	Auto	PK	5076	-4.3	5.0	1015	
+13	True	Auto	PK	5516	1.8	7.5	735.5	
+14	True	Auto	PK	5972	6.0	2.0	2986	
+15	True	Auto	PK	5972	-1.7	5.0	1194	
+16	True	Auto	PK	7000	-4.8	5.0	1400	
+17	True	Auto	PK	9652	-3.6	1.8	5362	
+18	True	Auto	PK	11232	4.5	2.4	4680	
+19	True	Auto	PK	12427	-7.7	1.5	8285	
+20	True	Auto	None	
+21	True	Auto	None	
+22	True	Auto	None	
+23	True	Auto	None	
+24	True	Auto	None	
+25	True	Auto	None	
+26	True	Auto	None	
+27	True	Auto	None	
+28	True	Auto	None	
+29	True	Auto	None	
+30	True	Auto	None	
+31	True	Auto	None	
+
+
+
+## CH5
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	91	-4.8	5.0	18.20	
+2	True	Auto	PK	121	-4.0	4.7	25.74	
+3	True	Auto	PK	137	-12.0	2.2	62.27	
+4	True	Auto	PK	171	-12.0	3.3	51.82	
+5	True	Auto	PK	227	6.0	1.0	227.0	
+6	True	Auto	PK	243	-4.6	5.0	48.60	
+7	True	Auto	PK	307	-6.3	5.0	61.40	
+8	True	Auto	PK	343	6.0	4.7	72.98	
+9	True	Auto	PK	377	-2.1	4.9	76.94	
+10	True	Auto	PK	800	2.3	5.5	145.5	
+11	True	Auto	PK	879	-8.2	4.1	214.4	
+12	True	Auto	PK	924	6.0	1.0	924.0	
+13	True	Auto	PK	1096	6.0	1.0	1096	
+14	True	Auto	PK	1131	-12.0	5.0	226.2	
+15	True	Auto	PK	1141	-4.0	5.0	228.2	
+16	True	Auto	PK	1405	-6.0	5.0	281.0	
+17	True	Auto	PK	1771	-8.1	4.1	432.0	
+18	True	Auto	None	
+19	True	Auto	None	
+20	True	Auto	None	
+21	True	Auto	None	
+22	True	Auto	None	
+23	True	Auto	None	
+24	True	Auto	None	
+25	True	Auto	None	
+26	True	Auto	None	
+27	True	Auto	None	
+28	True	Auto	None	
+29	True	Auto	None	
+30	True	Auto	None	
+31	True	Auto	None	
+
+
+## CH6
+
+Configurable_PEQ
+Number	Enabled	Control	Type	Frequency(Hz)	Gain(dB)	Q	Bandwidth(Hz)	TargetT60(ms)	
+1	True	Auto	PK	96	-1.7	5.0	19.20	
+2	True	Auto	PK	112	-6.0	5.0	22.40	
+3	True	Auto	PK	177	-11.9	3.9	45.38	
+4	True	Auto	PK	191	-0.9	5.0	38.20	
+5	True	Auto	PK	218	3.0	3.6	60.56	
+6	True	Auto	PK	235	6.0	7.5	31.33	
+7	True	Auto	PK	259	-6.9	5.0	51.80	
+8	True	Auto	PK	287	5.3	7.5	38.27	
+9	True	Auto	PK	301	-10.2	5.0	60.20	
+10	True	Auto	PK	902	-9.0	5.0	180.4	
+11	True	Auto	PK	945	6.0	1.0	945.0	
+12	True	Auto	PK	1010	6.0	5.1	198.0	
+13	True	Auto	PK	1134	-7.9	5.0	226.8	
+14	True	Auto	PK	1396	-2.4	5.0	279.2	
+15	True	Auto	None	
+16	True	Auto	None	
+17	True	Auto	None	
+18	True	Auto	None	
+19	True	Auto	None	
+20	True	Auto	None	
+21	True	Auto	None	
+22	True	Auto	None	
+23	True	Auto	None	
+24	True	Auto	None	
+25	True	Auto	None	
+26	True	Auto	None	
+27	True	Auto	None	
+28	True	Auto	None	
+29	True	Auto	None	
+30	True	Auto	None	
+31	True	Auto	None	
